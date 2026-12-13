@@ -1,14 +1,12 @@
-# Hi, I'm Piotr
+# Piotr
 
-<img align="right" src="./assets/console.svg" width="120" alt="Pixel art of a handheld console displaying code brackets">
+I study computer science in Poland. I build web apps and turn “what if?” questions into automated tests.
 
-I'm a computer science engineering student at the **University of Silesia**.
+**[School API](https://github.com/Peter-Ka-hub/java-app)** · Java  
+Does a failed update leave the original grade intact? [API test →](https://github.com/Peter-Ka-hub/java-app/blob/6e3adbc56801d8d93461f92a38dace90adb33a4b/src/test/java/com/example/demo/SchoolManagementHttpTest.java#L213-L239)
 
-At **Keywords Studios**, I ran smoke and regression tests across PC, consoles, and Apple devices and documented findings in Jira.
+**[ElectroRadar](https://github.com/Peter-Ka-hub/electroradar)** · Python  
+Can a search for a PS5 tell a console from a controller? [Search test →](https://github.com/Peter-Ka-hub/electroradar/blob/4fcb03f8e3cc142bfe21fbbd5b1aca859e326850/tests/test_market.py#L204-L209)
 
-I'm now building my skills in **Java backend development** and **test automation**.
-
-## Featured project
-
-**[ElectroRadar](https://github.com/Peter-Ka-hub/electroradar)** · `Python` `Flask` `SQLite`  
-A local search tool for electronics listings. Schedule searches, filter by requirements, and rank matches by preference.
+**[Performance Review Assistant](https://github.com/Peter-Ka-hub/hacknation-asystent-ocen-okresowych2)** · TypeScript  
+What’s one month after January 31 in a leap year? [Calendar test →](https://github.com/Peter-Ka-hub/hacknation-asystent-ocen-okresowych2/blob/b7274e624b715ea11f077c01075df8da95ead1bc/src/domain/rules.test.ts#L17-L23)
